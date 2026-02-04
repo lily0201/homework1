@@ -1,0 +1,10 @@
+^D:\HOMEWORK1\BUILD\CMAKEFILES\8BC964BB7C727378CF0056993E29FC26\GENERATE.STAMP.RULE
+setlocal
+"D:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/homework1 -BD:/homework1/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/homework1/build/robot_judge.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
